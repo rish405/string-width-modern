@@ -2,6 +2,14 @@
   "name": "string-width-modern",
   "version": "0.1.0",
   "description": "Accurate displayed string width with grapheme-aware Unicode handling",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rish405/string-width-modern.git"
+  },
+  "homepage": "https://github.com/rish405/string-width-modern#readme",
+  "bugs": {
+    "url": "https://github.com/rish405/string-width-modern/issues"
+  },
   "license": "MIT",
   "type": "module",
   "main": "dist/index.cjs",
